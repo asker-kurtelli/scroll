@@ -3,13 +3,15 @@ import { Provider, Turn } from '../types';
 import { chatgpt } from '../providers/chatgpt';
 import { claude } from '../providers/claude';
 import { gemini } from '../providers/gemini';
+import { perplexity } from '../providers/perplexity';
 
-const PROVIDERS: Provider[] = [chatgpt, claude, gemini];
+const PROVIDERS: Provider[] = [chatgpt, claude, gemini, perplexity];
 
 const TURN_SELECTORS: Record<Provider['name'], string> = {
     chatgpt: 'section[data-turn], section[data-testid^="conversation-turn"], article[data-turn], article[data-testid^="conversation-turn"], [data-message-author-role]',
     claude: '[data-testid="conversation-turn"], [data-testid="user-message"], [data-testid="assistant-response"], [data-testid="assistant-message"], .font-user-message, .font-claude-response',
-    gemini: 'user-query, model-response'
+    gemini: 'user-query, model-response',
+    perplexity: '.group\\/query.relative, div.-inset-md.absolute, .pb-md, .prose, [data-testid*="response"], div[role="article"]'
 };
 
 const hasTurns = (provider: Provider, root: ParentNode) =>

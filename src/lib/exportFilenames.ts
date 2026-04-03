@@ -21,7 +21,7 @@ function getDateStr(): string {
 export function getChatTitle(): string {
   const raw = document.title || '';
   return raw
-    .replace(/\s*[-–|·]\s*(ChatGPT|Claude|Gemini|Google Gemini|Anthropic|OpenAI).*$/i, '')
+    .replace(/\s*[-–|·]\s*(ChatGPT|Claude|Gemini|Google Gemini|Perplexity|Anthropic|OpenAI).*$/i, '')
     .trim() || 'Chat';
 }
 

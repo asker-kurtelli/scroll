@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Scroll is a Chrome/Firefox extension that adds a navigation sidebar to AI chat interfaces (ChatGPT, Claude, Gemini). Press `Cmd+;` to toggle a table of contents for the current conversation, copy turns, and export chats.
+Scroll is a Chrome/Firefox extension that adds a navigation sidebar to AI chat interfaces (ChatGPT, Claude, Gemini, Perplexity). Press `Cmd+;` to toggle a table of contents for the current conversation, copy turns, and export chats.
 
 ## Commands
 
@@ -37,7 +37,7 @@ The main component. Features:
 ### Provider system (`src/providers/`)
 
 - `Provider` interface in `src/types/index.ts`: `isMatch()`, `getTurns(container)`, `getChatTitle()`
-- Implementations: `chatgpt.ts`, `claude.ts`, `gemini.ts`
+- Implementations: `chatgpt.ts`, `claude.ts`, `gemini.ts`, `perplexity.ts`
 
 ### Utilities (`src/lib/`)
 
@@ -75,4 +75,4 @@ The main component. Features:
 
 ## Build
 
-Manifest V3 with `@crxjs/vite-plugin`. Content script runs only on ChatGPT, Claude, and Gemini domains.
+Manifest V3 with `@crxjs/vite-plugin`. Content script runs only on ChatGPT, Claude, Gemini, and Perplexity domains.

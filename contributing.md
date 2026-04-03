@@ -18,7 +18,7 @@ Load `dist/` as an unpacked extension in Chrome (`chrome://extensions` > Develop
 
 ## Ways to contribute
 
-**Report bugs** — Open an issue with steps to reproduce, expected vs actual behavior, browser version, and which platform (ChatGPT/Claude/Gemini).
+**Report bugs** — Open an issue with steps to reproduce, expected vs actual behavior, browser version, and which platform (ChatGPT/Claude/Gemini/Perplexity).
 
 **Suggest features** — Open an issue describing the problem, your proposed solution, and why it benefits users.
 
@@ -37,6 +37,7 @@ Before submitting a PR:
 - [ ] Works on ChatGPT
 - [ ] Works on Claude
 - [ ] Works on Gemini
+- [ ] Works on Perplexity
 - [ ] Works in Chrome and Firefox
 - [ ] Keyboard shortcuts work
 - [ ] Search/filter works

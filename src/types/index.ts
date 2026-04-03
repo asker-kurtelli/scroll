@@ -15,7 +15,7 @@ export interface Turn {
 }
 
 export interface Provider {
-    name: 'chatgpt' | 'claude' | 'gemini';
+    name: 'chatgpt' | 'claude' | 'gemini' | 'perplexity';
     isMatch: () => boolean;
     scrollContainerSelector: string;
     getTurns: (container: HTMLElement) => Turn[];

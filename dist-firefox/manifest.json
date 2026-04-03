@@ -14,13 +14,15 @@
   "content_scripts": [
     {
       "js": [
-        "assets/main.tsx-CrjknqIn.js"
+        "assets/main.tsx-zc6VR5Tk.js"
       ],
       "matches": [
         "https://chatgpt.com/*",
         "https://www.chatgpt.com/*",
         "https://claude.ai/*",
-        "https://gemini.google.com/*"
+        "https://gemini.google.com/*",
+        "https://perplexity.ai/*",
+        "https://www.perplexity.ai/*"
       ],
       "run_at": "document_idle"
     }
@@ -46,11 +48,13 @@
         "https://chatgpt.com/*",
         "https://claude.ai/*",
         "https://gemini.google.com/*",
-        "https://www.chatgpt.com/*"
+        "https://perplexity.ai/*",
+        "https://www.chatgpt.com/*",
+        "https://www.perplexity.ai/*"
       ],
       "resources": [
         "assets/whats-next-MXouIo6L.png",
-        "assets/main.tsx-CrjknqIn.js"
+        "assets/main.tsx-zc6VR5Tk.js"
       ],
       "use_dynamic_url": false
     }
