@@ -2,7 +2,7 @@
 
 **Navigate, copy, and export your AI conversations.**
 
-A browser extension that adds a navigation sidebar to ChatGPT, Claude, and Gemini. Jump to any turn, copy prompts and responses, and export full conversations.
+A browser extension that adds a navigation sidebar to ChatGPT, Claude, Gemini, and Perplexity. Jump to any turn, copy prompts and responses, and export full conversations.
 
 <p align="center">
   <img src="assets/demo.png" alt="Scroll sidebar" width="800">
@@ -58,7 +58,7 @@ Load `dist-firefox/` as a temporary add-on (`about:debugging` > This Firefox > L
 
 ## How it works
 
-Scroll runs as a content script on ChatGPT, Claude, and Gemini. It watches the DOM for conversation turns using a MutationObserver and renders a sidebar table of contents inside a Shadow DOM.
+Scroll runs as a content script on ChatGPT, Claude, Gemini, and Perplexity. It watches the DOM for conversation turns using a MutationObserver and renders a sidebar table of contents inside a Shadow DOM.
 
 No data leaves your browser. No account required. No permissions beyond content script injection.
 

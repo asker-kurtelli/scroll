@@ -17,6 +17,9 @@ function checkIsChatPage(providerName: string): boolean {
     case 'gemini':
       // /app/{id} (but not /app alone which is the home page)
       return /^\/app\/.+/.test(path);
+    case 'perplexity':
+      // /search or /search/{id} for active threads, /page/{id} for shared pages
+      return /^\/(search|page)(\/.+)?$/.test(path);
     default:
       return false;
   }
@@ -25,7 +28,7 @@ function checkIsChatPage(providerName: string): boolean {
 const App = () => {
   const { turns, provider, container } = useChatTurns();
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
-  const isProviderSupported = !!provider && ['chatgpt', 'claude', 'gemini'].includes(provider.name);
+  const isProviderSupported = !!provider && ['chatgpt', 'claude', 'gemini', 'perplexity'].includes(provider.name);
 
   // Track whether we're on a chat page (reactive to SPA navigation)
   const [isChatPage, setIsChatPage] = useState(() =>

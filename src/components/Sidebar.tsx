@@ -6,6 +6,7 @@ import { scrollToElement } from '../lib/scroll';
 import { chatgpt } from '../providers/chatgpt';
 import { claude } from '../providers/claude';
 import { gemini } from '../providers/gemini';
+import { perplexity } from '../providers/perplexity';
 import { showToast as emitToast, type ToastType } from '../services/toast';
 import { serializeNodeToMarkdown, renderMarkdownToHtml, stripMarkdown } from '../lib/markdownUtil';
 import { downloadFile } from '../lib/download';
@@ -327,6 +328,7 @@ export default function Sidebar({ turns, providerName, container, isOpen, isPaus
         if (providerName === 'chatgpt') return 'ChatGPT';
         if (providerName === 'claude') return 'Claude';
         if (providerName === 'gemini') return 'Gemini';
+        if (providerName === 'perplexity') return 'Perplexity';
         return 'your assistant';
     }, [providerName]);
 
@@ -558,7 +560,7 @@ export default function Sidebar({ turns, providerName, container, isOpen, isPaus
 
     const generateChatTitle = useCallback((turnList: Turn[]) => {
         if (providerName) {
-            const provider = [chatgpt, claude, gemini].find(p => p.name === providerName);
+            const provider = [chatgpt, claude, gemini, perplexity].find(p => p.name === providerName);
             const scrapedTitle = provider?.getChatTitle?.();
             if (scrapedTitle) return scrapedTitle;
         }

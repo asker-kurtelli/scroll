@@ -15,7 +15,9 @@
         "https://chatgpt.com/*",
         "https://www.chatgpt.com/*",
         "https://claude.ai/*",
-        "https://gemini.google.com/*"
+        "https://gemini.google.com/*",
+        "https://perplexity.ai/*",
+        "https://www.perplexity.ai/*"
       ],
       "js": [
         "src/main.tsx"

@@ -1,8 +1,8 @@
 {
-  "../../../@crx/manifest": {
-    "file": "assets/crx-manifest.js-DyZ2CSta.js",
+  "../../../../../@crx/manifest": {
+    "file": "assets/crx-manifest.js-KHSIe9yl.js",
     "name": "crx-manifest.js",
-    "src": "../../../@crx/manifest",
+    "src": "../../../../../@crx/manifest",
     "isEntry": true
   },
   "assets/whats-next.png": {
@@ -10,7 +10,7 @@
     "src": "assets/whats-next.png"
   },
   "src/main.tsx": {
-    "file": "assets/main.tsx-CrjknqIn.js",
+    "file": "assets/main.tsx-zc6VR5Tk.js",
     "name": "main.tsx",
     "src": "src/main.tsx",
     "isEntry": true,
